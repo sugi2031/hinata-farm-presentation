@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今後の展望とリクエスト - 丹波篠山ひなたファーム</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background-color: #F5F5DC;
+        font-family: sans-serif;
+        padding: 1.5rem;
+        position: relative;
+      }
+      .slide-title {
+        font-size: 36px;
+        color: #4A7C59;
+        text-align: center;
+        margin-bottom: 1.5rem;
+        font-weight: bold;
+        font-family: serif;
+      }
+      .content-container {
+        display: flex;
+        justify-content: space-between;
+        min-height: 450px;
+      }
+      .text-content {
+        width: 45%;
+        padding-right: 1.5rem;
+      }
+      .image-content {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .vision-box {
+        background-color: rgba(244, 211, 94, 0.15);
+        border-radius: 8px;
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+        border-left: 4px solid #F4D35E;
+      }
+      .vision-title {
+        font-size: 22px;
+        color: #8B5A2B;
+        margin-bottom: 0.5rem;
+        font-weight: bold;
+        text-align: center;
+      }
+      .vision-content {
+        font-size: 18px;
+        color: #333;
+        text-align: center;
+      }
+      .request-section {
+        margin-top: 1.5rem;
+      }
+      .request-title {
+        font-size: 22px;
+        color: #4A7C59;
+        margin-bottom: 1rem;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+      }
+      .request-title i {
+        margin-right: 0.5rem;
+      }
+      .request-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      .request-item {
+        width: calc(50% - 0.5rem);
+        background-color: white;
+        border-radius: 8px;
+        padding: 0.75rem;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      .request-icon {
+        color: #4A7C59;
+        font-size: 24px;
+        margin-bottom: 0.5rem;
+        text-align: center;
+      }
+      .request-name {
+        font-size: 16px;
+        color: #8B5A2B;
+        font-weight: bold;
+        margin-bottom: 0.25rem;
+        text-align: center;
+      }
+      .request-desc {
+        font-size: 14px;
+        color: #333;
+        text-align: center;
+      }
+      .image-box {
+        width: 100%;
+        height: 210px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        margin-bottom: 1rem;
+      }
+      .image-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .image-caption {
+        text-align: center;
+        font-size: 14px;
+        color: #8B5A2B;
+        margin-bottom: 1rem;
+      }
+      .page-number {
+        position: absolute;
+        bottom: 1rem;
+        right: 1rem;
+        color: #8B5A2B;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="slide-title">今後の展望とリクエスト</h1>
+      
+      <div class="content-container">
+        <div class="text-content">
+          <div class="vision-box">
+            <div class="vision-title">農業 × 宿泊 × IT の三位一体</div>
+            <p class="vision-content">
+              「美味しさと癒し」を届ける農泊スタイルを確立し、<br>
+              食と人、人と自然をつなぐ架け橋となることを目指します
+            </p>
+          </div>
+          
+          <div class="request-section">
+            <div class="request-title">
+              <i class="fas fa-handshake"></i>連携希望
+            </div>
+            <div class="request-list">
+              <div class="request-item">
+                <div class="request-icon"><i class="fas fa-utensils"></i></div>
+                <div class="request-name">飲食業・食品関連</div>
+                <div class="request-desc">特産品の仕入れ・コラボレーション</div>
+              </div>
+              
+              <div class="request-item">
+                <div class="request-icon"><i class="fas fa-hotel"></i></div>
+                <div class="request-name">観光・宿泊業</div>
+                <div class="request-desc">地域連携・相互送客の仕組み構築</div>
+              </div>
+              
+              <div class="request-item">
+                <div class="request-icon"><i class="fas fa-laptop-code"></i></div>
+                <div class="request-name">IT導入支援</div>
+                <div class="request-desc">農業・宿泊業のIT化サポート</div>
+              </div>
+              
+              <div class="request-item">
+                <div class="request-icon"><i class="fas fa-users"></i></div>
+                <div class="request-name">体験プログラム</div>
+                <div class="request-desc">農業体験・食育活動の共同開発</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="image-content">
+          <div class="image-box">
+            <img src="/home/ubuntu/upload/search_images/axxbz7ku7c3s.jpg" alt="丹波篠山の風景">
+            <div class="image-caption">丹波篠山の美しい里山風景</div>
+          </div>
+          
+          <div class="image-box">
+            <img src="/home/ubuntu/upload/search_images/2Hj0k1ZQfed9.jpg" alt="IT活用のイメージ">
+            <div class="image-caption">最新技術を活用した農業の未来</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="page-number">9 / 10</div>
+    </div>
+  </body>
+</html>
+

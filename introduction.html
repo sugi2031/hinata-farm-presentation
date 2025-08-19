@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>事業紹介 - 丹波篠山ひなたファーム</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background-color: #F5F5DC;
+        font-family: sans-serif;
+        padding: 2rem;
+        position: relative;
+      }
+      .slide-title {
+        font-size: 36px;
+        color: #4A7C59;
+        text-align: center;
+        margin-bottom: 2rem;
+        font-weight: bold;
+        font-family: serif;
+      }
+      .content-container {
+        display: flex;
+        justify-content: space-between;
+        min-height: 500px;
+      }
+      .text-content {
+        width: 45%;
+        padding-right: 2rem;
+      }
+      .image-content {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .business-section {
+        margin-bottom: 1.5rem;
+        padding: 1rem;
+        border-left: 4px solid #4A7C59;
+        background-color: rgba(74, 124, 89, 0.1);
+      }
+      .business-title {
+        font-size: 24px;
+        color: #8B5A2B;
+        margin-bottom: 0.5rem;
+        font-weight: bold;
+      }
+      .business-description {
+        font-size: 20px;
+        color: #333;
+      }
+      .image-box {
+        width: 100%;
+        height: 150px;
+        margin-bottom: 1rem;
+        overflow: hidden;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+      .image-box img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+      }
+      .image-caption {
+        text-align: center;
+        font-size: 16px;
+        color: #8B5A2B;
+        margin-top: 0.25rem;
+        margin-bottom: 1rem;
+      }
+      .page-number {
+        position: absolute;
+        bottom: 1rem;
+        right: 1rem;
+        color: #8B5A2B;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="slide-title">事業紹介</h1>
+      
+      <div class="content-container">
+        <div class="text-content">
+          <div class="business-section">
+            <h2 class="business-title">農業</h2>
+            <p class="business-description">
+              丹波篠山の豊かな自然環境を活かし、「幻の枝豆」と呼ばれる黒枝豆、甘みの強いアスパラガス、栄養価の高い平飼い卵を生産。健康志向の消費者と観光客に人気の農産物を提供しています。
+            </p>
+          </div>
+          
+          <div class="business-section">
+            <h2 class="business-title">宿泊</h2>
+            <p class="business-description">
+              一棟貸しロッヂ「Villa壮景」を運営。農場に隣接し、里山の自然を満喫できる宿泊施設です。農業体験や旬の食材を活かした料理を通じて、都市部からの来訪者に特別な体験を提供しています。
+            </p>
+          </div>
+          
+          <div class="business-section">
+            <h2 class="business-title">IT</h2>
+            <p class="business-description">
+              農業と宿泊業の効率化を図るITツールを導入。収穫量の自動集計、売上分析、宿泊予約・顧客管理システムなど、データを活用した経営改善と顧客満足度向上に取り組んでいます。
+            </p>
+          </div>
+        </div>
+        
+        <div class="image-content">
+          <div class="image-box">
+            <img src="/home/ubuntu/upload/search_images/8yEInMEm0qBE.jpg" alt="アスパラガス収穫">
+            <div class="image-caption">アスパラガス栽培</div>
+          </div>
+          
+          <div class="image-box">
+            <img src="/home/ubuntu/upload/search_images/RgibftwQ7i4D.jpg" alt="平飼い卵の養鶏場">
+            <div class="image-caption">平飼い養鶏</div>
+          </div>
+          
+          <div class="image-box">
+            <img src="/home/ubuntu/upload/search_images/GBFYnAnIZTa4.jpg" alt="Villa壮景">
+            <div class="image-caption">一棟貸しロッヂ「Villa壮景」</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="page-number">2 / 10</div>
+    </div>
+  </body>
+</html>
+

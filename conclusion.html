@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>まとめ - 丹波篠山ひなたファーム</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background-image: url('/home/ubuntu/upload/search_images/EfNUXQ6Ddy3G.jpg');
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        font-family: serif;
+      }
+      .content-overlay {
+        width: 100%;
+        min-height: 720px;
+        background-color: rgba(0, 0, 0, 0.6);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+      }
+      .slide-title {
+        font-size: 48px;
+        color: #F5F5DC;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        margin-bottom: 3rem;
+        text-align: center;
+        font-weight: bold;
+      }
+      .keywords-container {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 3rem;
+      }
+      .keyword {
+        background-color: rgba(74, 124, 89, 0.7);
+        color: #F5F5DC;
+        font-size: 24px;
+        padding: 1rem 2rem;
+        margin: 0 1rem;
+        border-radius: 50px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+      }
+      .thank-you {
+        font-size: 36px;
+        color: #F4D35E;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        margin-bottom: 3rem;
+        text-align: center;
+      }
+      .contact-container {
+        background-color: rgba(255, 255, 255, 0.8);
+        padding: 1.5rem;
+        border-radius: 8px;
+        width: 80%;
+        max-width: 600px;
+        margin-bottom: 2rem;
+      }
+      .contact-title {
+        font-size: 24px;
+        color: #4A7C59;
+        text-align: center;
+        margin-bottom: 1rem;
+        font-weight: bold;
+      }
+      .contact-info {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+      }
+      .contact-item {
+        display: flex;
+        align-items: center;
+        margin: 0.5rem 1rem;
+      }
+      .contact-icon {
+        color: #8B5A2B;
+        font-size: 20px;
+        margin-right: 0.5rem;
+      }
+      .contact-text {
+        font-size: 18px;
+        color: #333;
+        font-family: sans-serif;
+      }
+      .company-name {
+        font-size: 20px;
+        color: #F5F5DC;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+        margin-top: 1rem;
+        text-align: center;
+      }
+      .page-number {
+        position: absolute;
+        bottom: 1rem;
+        right: 1rem;
+        color: #F5F5DC;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-overlay">
+        <h1 class="slide-title">まとめ</h1>
+        
+        <div class="keywords-container">
+          <div class="keyword">美味しさ</div>
+          <div class="keyword">体験</div>
+          <div class="keyword">課題解決</div>
+        </div>
+        
+        <div class="thank-you">ご清聴ありがとうございました</div>
+        
+        <div class="contact-container">
+          <div class="contact-title">お問い合わせ</div>
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-text">兵庫県丹波篠山市</div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-text">079-XXX-XXXX</div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-text">info@hinata-farm.jp</div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-globe"></i></div>
+              <div class="contact-text">www.hinata-farm.jp</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="company-name">丹波篠山ひなたファーム　杉尾</div>
+        
+        <div class="page-number">10 / 10</div>
+      </div>
+    </div>
+  </body>
+</html>
+

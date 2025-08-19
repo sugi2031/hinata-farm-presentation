@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT活用（2割部分） - 丹波篠山ひなたファーム</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background-color: #F5F5DC;
+        font-family: sans-serif;
+        padding: 1.5rem;
+        position: relative;
+      }
+      .slide-title {
+        font-size: 36px;
+        color: #4A7C59;
+        text-align: center;
+        margin-bottom: 1.5rem;
+        font-weight: bold;
+        font-family: serif;
+      }
+      .content-container {
+        display: flex;
+        justify-content: space-between;
+        min-height: 450px;
+      }
+      .text-content {
+        width: 45%;
+        padding-right: 1.5rem;
+      }
+      .visual-content {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .it-section {
+        margin-bottom: 1.5rem;
+        background-color: rgba(74, 124, 89, 0.05);
+        border-radius: 8px;
+        padding: 1rem;
+      }
+      .it-title {
+        font-size: 22px;
+        color: #8B5A2B;
+        margin-bottom: 0.5rem;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+      }
+      .it-title i {
+        margin-right: 0.5rem;
+        color: #478C5C;
+      }
+      .it-content {
+        font-size: 18px;
+        color: #333;
+        padding-left: 2rem;
+      }
+      .benefit-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 0.5rem;
+      }
+      .benefit-icon {
+        color: #F4D35E;
+        margin-right: 0.5rem;
+      }
+      .image-box {
+        width: 100%;
+        height: 220px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        margin-bottom: 1rem;
+      }
+      .image-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .chart-container {
+        width: 100%;
+        height: 220px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        padding: 1rem;
+      }
+      .chart-title {
+        font-size: 16px;
+        color: #8B5A2B;
+        text-align: center;
+        margin-bottom: 0.5rem;
+      }
+      .page-number {
+        position: absolute;
+        bottom: 1rem;
+        right: 1rem;
+        color: #8B5A2B;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="slide-title">IT活用（2割部分）</h1>
+      
+      <div class="content-container">
+        <div class="text-content">
+          <div class="it-section">
+            <div class="it-title">
+              <i class="fas fa-chart-bar"></i>収穫量の自動集計・売上分析
+            </div>
+            <p class="it-content">
+              タブレット入力による収穫データの自動集計と、売上データの分析により、効率的な生産計画と販売戦略の立案が可能になりました。
+            </p>
+          </div>
+          
+          <div class="it-section">
+            <div class="it-title">
+              <i class="fas fa-calendar-alt"></i>宿泊予約・顧客管理
+            </div>
+            <p class="it-content">
+              オンライン予約システムと顧客管理ツールの導入により、予約管理の効率化と顧客情報の一元管理を実現。リピーター獲得にも貢献しています。
+            </p>
+          </div>
+          
+          <div class="it-section">
+            <div class="it-title">
+              <i class="fas fa-eye"></i>ITで"見える化"を実現
+            </div>
+            <p class="it-content">
+              データの可視化により、経営課題の早期発見と迅速な対応が可能に。以下の効果が得られています：
+            </p>
+            <div class="it-content">
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check-circle"></i></div>
+                <div>作業時間の20%削減</div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check-circle"></i></div>
+                <div>顧客満足度の向上</div>
+              </div>
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-check-circle"></i></div>
+                <div>意思決定の迅速化</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="visual-content">
+          <div class="image-box">
+            <img src="/home/ubuntu/upload/search_images/scPiE2RNyfKB.jpg" alt="IT活用のイメージ">
+          </div>
+          
+          <div class="chart-container">
+            <div class="chart-title">IT導入による業務効率化の効果</div>
+            <canvas id="efficiencyChart"></canvas>
+          </div>
+        </div>
+      </div>
+      
+      <div class="page-number">8 / 10</div>
+    </div>
+    
+    <script>
+      // グラフの作成
+      const ctx = document.getElementById('efficiencyChart').getContext('2d');
+      const efficiencyChart = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['予約管理', '在庫管理', '顧客対応', 'データ分析'],
+          datasets: [{
+            label: 'IT導入前（作業時間：分/日）',
+            data: [60, 45, 30, 50],
+            backgroundColor: '#8B5A2B',
+          }, {
+            label: 'IT導入後（作業時間：分/日）',
+            data: [15, 20, 15, 20],
+            backgroundColor: '#4A7C59',
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                boxWidth: 12,
+                font: {
+                  size: 10
+                }
+              }
+            }
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              title: {
+                display: true,
+                text: '作業時間（分/日）',
+                font: {
+                  size: 10
+                }
+              }
+            },
+            x: {
+              ticks: {
+                font: {
+                  size: 10
+                }
+              }
+            }
+          }
+        }
+      });
+    </script>
+  </body>
+</html>
+

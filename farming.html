@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>農業の取り組み - 丹波篠山ひなたファーム</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background-color: #F5F5DC;
+        font-family: sans-serif;
+        padding: 2rem;
+        position: relative;
+      }
+      .slide-title {
+        font-size: 36px;
+        color: #4A7C59;
+        text-align: center;
+        margin-bottom: 2rem;
+        font-weight: bold;
+        font-family: serif;
+      }
+      .content-container {
+        display: flex;
+        justify-content: space-between;
+        min-height: 500px;
+      }
+      .text-content {
+        width: 45%;
+        padding-right: 2rem;
+      }
+      .image-content {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .section-title {
+        font-size: 24px;
+        color: #8B5A2B;
+        margin-bottom: 1rem;
+        margin-top: 1.5rem;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+      }
+      .section-title i {
+        margin-right: 0.5rem;
+        color: #4A7C59;
+      }
+      .section-content {
+        font-size: 20px;
+        color: #333;
+        margin-bottom: 1rem;
+        padding-left: 1.5rem;
+      }
+      .highlight {
+        background-color: rgba(244, 211, 94, 0.3);
+        padding: 0.2rem 0.4rem;
+        border-radius: 4px;
+      }
+      .image-box {
+        width: 100%;
+        max-width: 550px;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+      .image-box img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+      .image-caption {
+        text-align: center;
+        font-size: 16px;
+        color: #8B5A2B;
+        margin-top: 1rem;
+      }
+      .page-number {
+        position: absolute;
+        bottom: 1rem;
+        right: 1rem;
+        color: #8B5A2B;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="slide-title">農業の取り組み</h1>
+      
+      <div class="content-container">
+        <div class="text-content">
+          <div class="section-title">
+            <i class="fas fa-seedling"></i>主力作物
+          </div>
+          <ul class="section-content">
+            <li><span class="highlight">黒枝豆</span>：丹波篠山の特産品。甘みと旨味が特徴の「幻の枝豆」</li>
+            <li><span class="highlight">アスパラガス</span>：栄養価が高く、甘みの強い品種を栽培</li>
+            <li><span class="highlight">平飼い卵</span>：ストレスの少ない環境で育てた鶏の栄養豊富な卵</li>
+          </ul>
+          
+          <div class="section-title">
+            <i class="fas fa-recycle"></i>循環型農業
+          </div>
+          <p class="section-content">
+            鶏の排泄物を堆肥化し、野菜栽培に活用。野菜の残渣は発酵飼料として鶏に与えるなど、資源を循環させる持続可能な農業を実践しています。
+          </p>
+          
+          <div class="section-title">
+            <i class="fas fa-users"></i>ターゲット顧客層
+          </div>
+          <p class="section-content">
+            健康志向の強い30〜50代の女性や、本物の味を求める観光客に特に人気があります。安全・安心な食材へのこだわりと、生産者の顔が見える農業が評価されています。
+          </p>
+        </div>
+        
+        <div class="image-content">
+          <div class="image-box">
+            <img src="/home/ubuntu/upload/search_images/9DL5Yjc9sn6V.png" alt="循環型農業の図">
+          </div>
+          <div class="image-caption">ひなたファームの循環型農業モデル</div>
+        </div>
+      </div>
+      
+      <div class="page-number">3 / 10</div>
+    </div>
+  </body>
+</html>
+

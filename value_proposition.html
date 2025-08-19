@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>提供する価値 - 丹波篠山ひなたファーム</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background-color: #F5F5DC;
+        font-family: sans-serif;
+        padding: 1.5rem;
+        position: relative;
+      }
+      .slide-title {
+        font-size: 36px;
+        color: #4A7C59;
+        text-align: center;
+        margin-bottom: 1.5rem;
+        font-weight: bold;
+        font-family: serif;
+      }
+      .content-container {
+        display: flex;
+        justify-content: space-between;
+        min-height: 450px;
+      }
+      .text-content {
+        width: 45%;
+        padding-right: 1.5rem;
+      }
+      .image-content {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .value-formula {
+        background-color: rgba(244, 211, 94, 0.2);
+        border-radius: 8px;
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+        text-align: center;
+        border: 1px dashed #8B5A2B;
+      }
+      .formula-text {
+        font-size: 24px;
+        color: #4A7C59;
+        font-weight: bold;
+      }
+      .formula-equals {
+        font-size: 24px;
+        color: #8B5A2B;
+        margin: 0.25rem 0;
+      }
+      .value-section {
+        margin-bottom: 1rem;
+      }
+      .value-title {
+        font-size: 22px;
+        color: #8B5A2B;
+        margin-bottom: 0.25rem;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+      }
+      .value-title i {
+        margin-right: 0.5rem;
+        color: #4A7C59;
+      }
+      .value-content {
+        font-size: 18px;
+        color: #333;
+        padding-left: 1.5rem;
+      }
+      .transformation {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 1rem;
+        padding: 0.75rem;
+        background-color: rgba(74, 124, 89, 0.1);
+        border-radius: 8px;
+      }
+      .transformation-item {
+        text-align: center;
+        width: 45%;
+      }
+      .transformation-title {
+        font-size: 18px;
+        color: #8B5A2B;
+        margin-bottom: 0.25rem;
+      }
+      .transformation-content {
+        font-size: 16px;
+        color: #333;
+      }
+      .transformation-arrow {
+        color: #4A7C59;
+        font-size: 20px;
+      }
+      .image-box {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+      .image-box img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+      .image-caption {
+        text-align: center;
+        font-size: 16px;
+        color: #8B5A2B;
+        margin-top: 0.75rem;
+      }
+      .page-number {
+        position: absolute;
+        bottom: 1rem;
+        right: 1rem;
+        color: #8B5A2B;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <h1 class="slide-title">提供する価値</h1>
+      
+      <div class="content-container">
+        <div class="text-content">
+          <div class="value-formula">
+            <div class="formula-text">農業 × 宿泊</div>
+            <div class="formula-equals">↓</div>
+            <div class="formula-text">食と体験を提供</div>
+          </div>
+          
+          <div class="value-section">
+            <div class="value-title">
+              <i class="fas fa-gift"></i>贈り物としての価値
+            </div>
+            <p class="value-content">
+              丹波篠山の特産品として、贈答用の高級食材としての価値を提供。生産者の顔が見える安心感と特別感が喜ばれています。
+            </p>
+          </div>
+          
+          <div class="value-section">
+            <div class="value-title">
+              <i class="fas fa-map-marked-alt"></i>観光・体験・思い出づくり
+            </div>
+            <p class="value-content">
+              農業体験と宿泊を組み合わせた「農泊」により、都市部では得られない自然との触れ合いや食の体験を提供。家族や友人との収穫体験を通じて、共有できる思い出を創出します。
+            </p>
+          </div>
+          
+          <div class="transformation">
+            <div class="transformation-item">
+              <div class="transformation-title">ただの食材</div>
+              <div class="transformation-content">商品としての価値</div>
+            </div>
+            <div class="transformation-arrow">
+              <i class="fas fa-long-arrow-alt-right"></i>
+            </div>
+            <div class="transformation-item">
+              <div class="transformation-title">体験価値</div>
+              <div class="transformation-content">記憶に残る経験</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="image-content">
+          <div class="image-box">
+            <img src="/home/ubuntu/upload/search_images/y7cJXCPkWRxd.jpg" alt="農業体験の様子">
+          </div>
+          <div class="image-caption">農業体験を通じた価値提供 - 収穫の喜びを共有</div>
+        </div>
+      </div>
+      
+      <div class="page-number">6 / 10</div>
+    </div>
+  </body>
+</html>
+
